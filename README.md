@@ -2,6 +2,17 @@
 
 Interactive web atlas for exploring 3D models of declared monuments in Hong Kong. The project is a fully static site and includes its 11 optimized models and a local CesiumJS distribution.
 
+## Project Background
+
+This atlas makes CSDI 3D models of 11 Hong Kong declared monuments easier to explore in a normal browser. The original model archives total approximately 2.89 GB; the web collection reduces that to 116.1 MB through mesh simplification, compressed geometry, WebP textures, and on-demand 3D Tiles loading.
+
+The optimized models support public education and virtual exploration, but they are not substitutes for the original high-resolution files used in conservation research or measurement. See the HK GeoTiles article [3D scanning declared monuments: from roughly 3 GB to 110 MB](https://hkgeotiles.com/blog/declared-monuments-3dscan) for the optimization workflow and scope.
+
+## Related Links
+
+- [Live demo](https://historicalwalkhk.com/hk-monuments-atlas/)
+- [HK GeoTiles background article](https://hkgeotiles.com/blog/declared-monuments-3dscan)
+
 ## Features
 
 - Select monuments from a map or menu
@@ -30,13 +41,13 @@ Keep `vendor/`, `models/`, and the root data files together. When publishing on 
 
 ## Publish with Railway
 
-From the repository root, deploy the static site as a Railway Website service:
+From the repository root, deploy the static site to a standard Railway service:
 
 ```bash
-railway up --website --new --name HK-Monuments-Atlas-Web --message "Release v1.0.0"
+railway up --service HKMonumentsWeb --message "Release v1.0.1"
 ```
 
-Railway serves the root `index.html` and bundled assets directly from its edge network. No build command, backend, or environment variables are required.
+The included `Caddyfile` serves the bundled assets and configures the Content Security Policy required by Cesium's WebAssembly decoders. Railway Website services are unsuitable because their 25 MB per-file limit is below the size of one bundled model.
 
 ## Project contents
 
