@@ -1,0 +1,12 @@
+Monument,Official ZIP bytes,Web model bytes (unpacked),Size reduction %,Method
+Stanley Mosque,67407532,3914579,94.2,simplified mesh and compressed WebP textures
+"Former Kowloon-Canton Railway Clock Tower, Tsim Sha Tsui",392403853,4956482,98.7,simplified mesh and compressed WebP textures
+Rock Carving at Big Wave Bay,35105701,1242578,96.5,simplified mesh and compressed WebP textures
+"Rock Carving at Lung Ha Wan, Sai Kung",57808943,1505329,97.4,simplified mesh and compressed WebP textures
+"Rock Carving at Shek Pik, Lantau Island",37037000,1468129,96.0,simplified mesh and compressed WebP textures
+Fat Tat Tong,754032378,8485498,98.9,simplified mesh and compressed WebP textures
+Liu Man Shek Tong Ancestral Hall,806948559,36398904,95.5,simplified mesh and compressed WebP textures
+Rock Carvings on Cheung Chau,25901656,2151125,91.7,simplified mesh and compressed WebP textures
+Hau Wong Temple (Kowloon City),401846581,25098483,93.8,simplified mesh and compressed WebP textures
+Green Island Lighthouse Compound,26260553,26572894,-1.2,source retained (already uses Draco/WebP)
+Fortified Structure at Ha Pak Nai,287316507,4326603,98.5,simplified mesh and compressed WebP textures

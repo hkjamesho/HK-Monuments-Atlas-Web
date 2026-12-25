@@ -1,0 +1,33 @@
+1. Stanley Mosque
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM-UAT/tileset_Stanley_Mosque.zip
+  History: https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/120_Appraisal_En.pdf
+2. Former Kowloon-Canton Railway Clock Tower, Tsim Sha Tsui
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/ClockTower.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/kowloon/monuments_43/index.html
+3. Rock Carving at Big Wave Bay
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/BigWaveBay.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/hong-kong-island/monuments_01/index.html
+4. Rock Carving at Lung Ha Wan, Sai Kung
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/LungHaWan.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_16/index.html
+5. Rock Carving at Shek Pik, Lantau Island
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/ShekPik.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/outlying-islands/monuments_05/index.html
+6. Fat Tat Tong
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/FatTatTong.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_104/index.html
+7. Liu Man Shek Tong Ancestral Hall
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/LiuManShek.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_30/index.html
+8. Rock Carvings on Cheung Chau
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/CheungChauRockCarving.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/outlying-islands/monuments_14/index.html
+9. Hau Wong Temple (Kowloon City)
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/HauWongTemple.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/kowloon/monuments_108/index.html
+10. Green Island Lighthouse Compound
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/GreenIslandLighthouse.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/hong-kong-island/monuments_86/index.html
+11. Fortified Structure at Ha Pak Nai
+  Model: https://data11.map.gov.hk/api/3d-zip/amo/CESIUM/HaPakNai.zip
+  History: https://www.amo.gov.hk/en/historic-buildings/monuments/new-territories/monuments_99/index.html
