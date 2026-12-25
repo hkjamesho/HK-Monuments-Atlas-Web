@@ -28,6 +28,16 @@ Open <http://127.0.0.1:8080/>.
 
 Keep `vendor/`, `models/`, and the root data files together. When publishing on another static host, configure `.wasm` responses as `application/wasm` and `.b3dm` responses as `application/octet-stream`.
 
+## Publish with Railway
+
+From the repository root, deploy the static site as a Railway Website service:
+
+```bash
+railway up --website --new --name HK-Monuments-Atlas-Web --message "Release v1.0.0"
+```
+
+Railway serves the root `index.html` and bundled assets directly from its edge network. No build command, backend, or environment variables are required.
+
 ## Project contents
 
 - `index.html` and `style.css` — page structure and styling
