@@ -10,7 +10,7 @@ The optimized models support public education and virtual exploration, but they 
 
 ## Related Links
 
-- [Live demo](https://historicalwalkhk.com/hk-monuments-atlas/)
+- [Live demo](https://hkmonumentsweb-production.up.railway.app/)
 - [HK GeoTiles background article](https://hkgeotiles.com/blog/declared-monuments-3dscan)
 
 ## Features
