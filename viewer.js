@@ -12,7 +12,7 @@ async function openSite(key){
  active=key;target=null;opened=false;ready(false);
  $('address').textContent=r.address;$('description').textContent=r.desc;
  for(const pin of document.querySelectorAll('.pin'))pin.setAttribute('aria-pressed',`${pin.dataset.key===key}`);$('name').textContent=r.name;$('zh').textContent=r.zh;$('district').textContent=r.district;$('count').textContent=`${sites.indexOf(r)+1} / ${sites.length} models`;
- if(shape){viewer.scene.primitives.remove(shape);shape=null;}
+ if(shape){viewer.scene.primitives.removeAndDestroy(shape);shape=null;}
  message('Loading model…');
  try{
   if(!r.entry)throw Error('Model temporarily unavailable.');
