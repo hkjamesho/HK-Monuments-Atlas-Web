@@ -4,9 +4,9 @@ Interactive web atlas for exploring 3D models of declared monuments in Hong Kong
 
 ## Project Background
 
-This atlas makes CSDI 3D models of 11 Hong Kong declared monuments easier to explore in a normal browser. The original model archives total approximately 2.89 GB; the web collection reduces that to 116.1 MB through mesh simplification, compressed geometry, WebP textures, and on-demand 3D Tiles loading.
+This atlas makes CSDI 3D models of 11 Hong Kong declared monuments easier to explore in a normal browser. The original model archives total approximately 2.89 GB; the web collection reduces that to 161 MB through mesh simplification, compressed geometry, WebP textures, and on-demand 3D Tiles loading.
 
-The optimized models support public education and virtual exploration, but they are not substitutes for the original high-resolution files used in conservation research or measurement. See the HK GeoTiles article [3D scanning declared monuments: from roughly 3 GB to 110 MB](https://hkgeotiles.com/blog/declared-monuments-3dscan) for the optimization workflow and scope.
+The optimized models support public education and virtual exploration, but they are not substitutes for the original high-resolution files used in conservation research or measurement. See the HK GeoTiles article [3D scanning declared monuments](https://hkgeotiles.com/blog/declared-monuments-3dscan) for the optimization workflow and scope.
 
 ## Related Links
 
@@ -71,6 +71,6 @@ The included `Caddyfile` serves the bundled assets and configures the Content Se
 
 Models: CSDI 3D Models of Declared Monuments, Development Bureau (Works Branch), Hong Kong SAR Government. The bundled WFS snapshot identifies the `csdi:amo` layer. Map outline: Natural Earth. Renderer: CesiumJS (see `vendor/LICENSE.md`). Optimization: meshoptimizer/gltfpack.
 
-The web model assets total approximately 116.1 MB. Surface detail is reduced compared with the original 2.89 GB source archives. See `MODEL-SIZES.csv` for details.
+The web model assets total approximately 161 MB. Surface detail is reduced compared with the original 2.89 GB source archives. See `MODEL-SIZES.csv` for details.
 
 Source dataset: <https://portal.csdi.gov.hk/csdi-webpage/dataset/devb_wb_rcd_1733193340715_2375>

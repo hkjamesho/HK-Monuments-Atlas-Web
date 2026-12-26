@@ -19,7 +19,7 @@ CONTROL: Select a numbered pin or use the menu. Drag to rotate. Scroll,
 pinch or click + / − to zoom. With keyboard focus in the model use arrow
 keys, + and −. The 3D view does not pan. A WebGL 2-capable browser is required.
 
-MODEL SIZE: 2.89 GB of official source ZIPs → 116.1 MB of web model assets.
+MODEL SIZE: 2.89 GB of official source ZIPs → 161 MB of web model assets.
 Ten models are simplified and use WebP textures, quantized vertices and
 meshoptimizer compression. The lighthouse already uses Draco and WebP,
 so its source tiles are retained. Fine surface detail is reduced compared
