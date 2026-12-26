@@ -2,6 +2,8 @@
 
 Interactive web atlas for exploring 3D models of declared monuments in Hong Kong. The project is a fully static site and includes its 11 optimized models and a local CesiumJS distribution.
 
+![HK Monuments Atlas Web demo](docs/demo.png)
+
 ## Project Background
 
 This atlas makes CSDI 3D models of 11 Hong Kong declared monuments easier to explore in a normal browser. The original model archives total approximately 2.89 GB; the web collection reduces that to 161 MB through mesh simplification, compressed geometry, WebP textures, and on-demand 3D Tiles loading.
