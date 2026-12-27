@@ -2,7 +2,9 @@
 
 Interactive web atlas for exploring 3D models of declared monuments in Hong Kong. The project is a fully static site and includes its 11 optimized models and a local CesiumJS distribution.
 
-![HK Monuments Atlas Web demo](docs/demo.png)
+## Demo
+
+[![HK Monuments Atlas Web demo](docs/demo.png)](https://hkmonumentsweb-production.up.railway.app/)
 
 ## Project Background
 
